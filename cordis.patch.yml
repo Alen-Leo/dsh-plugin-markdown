@@ -1,0 +1,6 @@
+# dsh-plugin-markdown bundle layer: inserts the plugin row. The Host half is a
+# no-op marker; the browser half (package export `./client`) registers a
+# Mermaid layer on Chat's `conversation.chat.markdown.fence` slot.
+- insert:
+    - id: markdown
+      name: dsh-plugin-markdown

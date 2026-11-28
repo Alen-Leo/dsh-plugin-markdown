@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mermaid 图表",
+    "description": "在 Chat 中把 Mermaid 代码围栏渲染为图表，流式结束后显示，跟随明暗主题，并可切换源码"
+  }
+}

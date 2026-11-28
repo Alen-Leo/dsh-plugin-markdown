@@ -1,0 +1,5 @@
+# Echo LLM test fixture: registers the `echo` provider route backed by the
+# deterministic adapter in index.js. Mounted only in the E2E test profile.
+- insert:
+    - id: echo-llm
+      name: dsh-echo-llm

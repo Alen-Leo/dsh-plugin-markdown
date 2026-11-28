@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mermaid diagrams",
+    "description": "Render Mermaid code fences in Chat as diagrams after streaming settles, following light/dark themes, with a source toggle"
+  }
+}

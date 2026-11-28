@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Generated client bundle source maps stay local; the built client.*.js files
+# are committed so a fresh clone can be installed without a separate build.
+lib/**/*.map
+
+# Local probes and temporary output
+probe-out/
+.tmp-*/
+*.log
+*.tgz
+
+# Secrets and local environment
+.env
+.env.*
+*.key
+*.pem
+
+# OS and editor artifacts
+.DS_Store
+.idea/
+.vscode/
