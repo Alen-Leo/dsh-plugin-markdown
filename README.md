@@ -6,7 +6,7 @@ English | [简体中文](README.zh-CN.md)
 
 DSH plugin that renders **Mermaid diagrams** in **Chat** code fences. A fence whose info string is `mermaid` becomes an SVG diagram once its message settles; everything else about the conversation's Markdown is untouched.
 
-**Compatibility**: `engines.dsh` `>=0.2.2-rc.5 <0.3.0`; verified against dsh `0.2.2-rc.5` (Desktop runtime, Web UI).
+**Compatibility**: `engines.dsh` `^0.3.0-rc.1`; verified against dsh `0.3.0-rc.1` (Desktop runtime, Web UI).
 
 ## What it does
 

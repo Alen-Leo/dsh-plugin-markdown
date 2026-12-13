@@ -6,7 +6,7 @@
 
 在 dsh 对话的 **Chat** 代码围栏中渲染 **Mermaid 图表**：info string 为 `mermaid` 的围栏在消息落定后替换为 SVG 图表，对话中的其余 Markdown 完全不受影响。
 
-**兼容性**：`engines.dsh` `>=0.2.2-rc.5 <0.3.0`；已在 dsh `0.2.2-rc.5`（Desktop 运行时，Web 界面）验证。
+**兼容性**：`engines.dsh` `^0.3.0-rc.1`；已在 dsh `0.3.0-rc.1`（Desktop 运行时，Web 界面）验证。
 
 ## 功能
 

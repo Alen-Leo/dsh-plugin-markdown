@@ -27,7 +27,7 @@
   "author": "Alen <Alen299@163.com>",
   "engines": {
     "node": "^22.19.0 || >=24.0.0",
-    "dsh": ">=0.2.2-rc.5 <0.3.0"
+    "dsh": "^0.3.0-rc.1"
   },
   "dsh": {
     "manifestVersion": 1,
@@ -62,22 +62,22 @@
     "@deepseek-ai/cordis": ">=4.1.0 <5.0.0"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
-    "@deepseek-ai/dsh-client-locale": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-client-store": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-client-ui-chat": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-client-ui-primitives": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-client-ui-theme": "0.2.2-rc.5",
+    "@deepseek-ai/cordis": "4.2.0",
+    "@deepseek-ai/dsh-client-locale": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-store": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-chat": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-slots": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-theme": "0.3.0-rc.1",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^22.20.2",
-    "@types/react": "^18.3.32",
-    "@types/react-test-renderer": "^18.3.2",
+    "@types/react": "~19.3.3",
+    "@types/react-test-renderer": "~19.3.1",
     "jsdom": "^27.2.0",
     "mermaid": "^11.12.2",
-    "react": "18.3.1",
-    "react-test-renderer": "18.3.1",
+    "react": "19.3.1",
+    "react-test-renderer": "19.3.1",
     "tsdown": "^0.22.2",
     "typescript": "^5.8.3"
   },

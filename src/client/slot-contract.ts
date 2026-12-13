@@ -1,7 +1,7 @@
 /**
  * The one host contract this browser plugin plugs into.
  *
- * dsh 0.2.2-rc.5 declares `conversation.chat.markdown.fence` as a session-scoped
+ * dsh 0.3.0-rc.1 declares `conversation.chat.markdown.fence` as a session-scoped
  * HOC slot: Chat dispatches every language-tagged Markdown fence through it,
  * passing the fence info as owner props, and a registered layer receives the
  * plain code block as `children`. The slot and owner props are derived from the
